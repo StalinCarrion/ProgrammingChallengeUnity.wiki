@@ -4,4 +4,4 @@ _Obtener mediante un archivo JSON los datos y mostrarlos en un panel, mediante u
 
 * **Stalin Carrión** 
 ### Información📋
-El ejecutable se encuentra en la carpeta /Executable/ProgrammingChallengeStalinCarrion.exe . Para cambiar la información de los datos JSON se encuentra en /Executable/ProgrammingChallengeStalinCarrion_Data/StreamingAssets/JsonChallenge.json ``
+El ejecutable se encuentra en la carpeta [Executable](https://github.com/StalinCarrion/ProgrammingChallengeUnity/tree/main/ProgrammingChallengeStalinCarrion/Executable)/Executable/ProgrammingChallengeStalinCarrion.exe . Para cambiar la información de los datos JSON se encuentra en /Executable/ProgrammingChallengeStalinCarrion_Data/StreamingAssets/JsonChallenge.json ``
